@@ -23,6 +23,11 @@ for k in range(1, n):
         for i in range(n+1):
             a[j][i] = a[j][i] - m * a[k-1][i]
 
+print("")
+print("")
+
+print("")
+
 # Обратный ход
 
 x = [0 for i in range(n)]  # список полученных коэффициентов
