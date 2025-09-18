@@ -4,6 +4,15 @@
 print('Здравствуйте')
 n = int(input('Введите количество строк матрицы: '))
 
+print("")
+print("")
+
+
+print("")
+print("")
+
+print("")
+
 print('Введите СЛАУ в матричном виде')
 a = [[0 for j in range(n+1)] for i in range(n)]  # двумерный массив заполненный нулями
 for i in range(n):
@@ -22,6 +31,9 @@ for k in range(1, n):
         m = a[j][k-1] / a[k-1][k-1]
         for i in range(n+1):
             a[j][i] = a[j][i] - m * a[k-1][i]
+print("")
+print("")
+
 
 print("")
 print("")
